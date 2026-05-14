@@ -1,0 +1,9 @@
+bin/
+obj/
+Downloads/
+.drivecli/
+client_secret.json
+client_secret*.json
+*.user
+*.suo
+.vs/
